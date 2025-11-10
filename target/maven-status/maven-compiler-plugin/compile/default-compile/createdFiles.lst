@@ -1,0 +1,3 @@
+myapp\controller\WeatherController.class
+myapp\service\WeatherService.class
+myapp\WeatherServiceApplication.class
